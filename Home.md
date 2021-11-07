@@ -1,7 +1,8 @@
-Welcome to the WordPress-Theme-Boilerplate wiki!
 ## WordPress Theme Boilerplate
 
-This is a basic WordPress## ###  theme boilerplate for WordPress theme development.
+This is a basic WordPress theme boilerplate for WordPress theme development.
+This boilerplate is under development. You are welcome to assist to develop the theme and make it a great boilerplate for theme developers.
+
 
 #### File Architecture
 <pre>
